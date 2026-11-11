@@ -1,16 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Douglas Crawford - Software Developer</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css" />
-    <link rel="stylesheet" href="./style.css" />
+    <title>Douglas Crawford — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Douglas Crawford is a full-stack developer in Henderson, NV building with Rails, React, and TypeScript."
+    />
+    <meta property="og:title" content="Douglas Crawford — Full-Stack Developer" />
+    <meta
+      property="og:image"
+      content="https://user-images.githubusercontent.com/59629330/88467638-09f2f880-cea7-11ea-8579-1a53b67fe325.png"
+    />
+    <meta name="color-scheme" content="light dark" />
     <link
       rel="icon"
       type="image/png"
       href="https://user-images.githubusercontent.com/59629330/87881908-87f86080-c9ca-11ea-8181-48e1027458a4.png"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -22,628 +38,259 @@
         dataLayer.push(arguments);
       }
       gtag("js", new Date());
-
       gtag("config", "G-SR3PZ41W6V");
     </script>
-    <meta
-      property="og:image"
-      content="https://user-images.githubusercontent.com/59629330/88467638-09f2f880-cea7-11ea-8579-1a53b67fe325.png"
-    />
   </head>
   <body>
-    <!-- Navbar (sit on top) -->
-    <div class="w3-top">
-      <div class="w3-bar w3-white w3-wide w3-padding w3-card">
-        <a href="#home" class="w3-bar-item w3-button"
-          ><b>Douglas</b> Crawford</a
-        >
-        <!-- Float links to the right. Hide them on small screens -->
-        <div class="w3-right w3-hide-small">
-          <a href="#projects" class="w3-bar-item w3-button">Projects</a>
-          <a href="#about" class="w3-bar-item w3-button">About</a>
-          <a href="#skills" class="w3-bar-item w3-button">Skills</a>
-          <a href="#contact" class="w3-bar-item w3-button">Contact</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Header -->
-    <header
-      class="w3-display-container w3-content w3-wide"
-      style="max-width: 1500px"
-      id="home"
-    >
-      <img
-        class="w3-image splash-page-header-image"
-        src="./images/las_vegas.jpg"
-        alt="Architecture"
-        width="1500"
-        height="800"
-      />
-      <div class="w3-display-middle w3-margin-top w3-center splash-image-text">
-        <h1>Welcome. My name is</h1>
-        <h1 class="w3-xxlarge w3-text-white">
-          <span class="w3-padding w3-black w3-opacity-min"
-            >Douglas Crawford</span
-          >
-        </h1>
-        <h1>and I am a</h1>
-        <h1 class="w3-xxlarge w3-text-white">
-          <span class="w3-padding w3-black w3-opacity-min"
-            >Full-Stack Web Developer.</span
-          >
-        </h1>
+    <header class="nav">
+      <div class="container nav-inner">
+        <a href="#top" class="nav-name">Douglas Crawford</a>
+        <nav>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
       </div>
     </header>
 
-    <!-- Page content -->
-    <div class="w3-content w3-padding" style="max-width: 1564px">
-      <!-- Project Section -->
-      <div class="projects">
-        <div class="w3-container w3-padding-32" id="projects">
-          <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
-            Projects
-          </h3>
-          <h5 style="font-size: 12px">
-            Please Note: Apps may take a sec to spin up.
-          </h5>
+    <main id="top" class="container">
+      <!-- Intro -->
+      <section class="intro">
+        <p class="eyebrow">Full-stack developer · Henderson, NV</p>
+        <h1>
+          I build web apps with Rails&nbsp;and&nbsp;React —
+          <span class="muted">from the database to the last pixel.</span>
+        </h1>
+        <div class="intro-links">
+          <a class="button" href="mailto:doug.a.crawford@gmail.com">Get in touch</a>
+          <a class="link" href="Douglas_Crawford_Resume.pdf" target="_blank">Résumé ↗</a>
+          <a class="link" href="https://github.com/dacraw" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="link" href="https://www.linkedin.com/in/doug-a-crawford/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </section>
+
+      <!-- Work -->
+      <section id="work" class="section">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <p class="note">Hosted demos may take a few seconds to wake up.</p>
         </div>
 
-        <div class="w3-row-padding">
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">
-                Invoicer123
-              </div>
-              <div>
-                <a target="_blank" href="https://proposals.fly.dev/">
-                  <img src="images/invoicer123.png" alt="Invoicer123" />
-                </a>
-                <div class="project-sublinks">
-                  <a target="_blank" href="https://proposals.fly.dev/">Live</a>
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Create project invoice PDFs to be downloaded and used for any
-                  purpose, utilizing a simple UI that facilitates the process
-                  with a mobile-first approach.
-                </h5>
-                <ul>
-                  <li>
-                    React Router 7, React Hook Form, and jsPDF are used to
-                    implement the invoice creation process and user
-                    authentication
-                  </li>
-                  <li>
-                    Invoice preview is rendered within a React component and
-                    actually generated by jsPDF -- invoice information is
-                    persisted in Postgresql managed through Prisma ORM.
-                  </li>
-                </ul>
-              </div>
+        <ul class="projects">
+          <li class="project">
+            <a class="thumb" href="https://proposals.fly.dev/" target="_blank" rel="noopener">
+              <img src="images/invoicer123.png" alt="Invoicer123 screenshot" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h3>Invoicer123</h3>
+              <p>
+                Build project invoices in a simple, mobile-first UI and export
+                them as PDFs. The preview is rendered in React and generated by
+                jsPDF; invoices persist to Postgres through Prisma.
+              </p>
+              <p class="tags">React Router 7 · React Hook Form · jsPDF · Prisma · PostgreSQL</p>
+              <p class="project-links">
+                <a href="https://proposals.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
+              </p>
             </div>
-          </div>
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">
-                Dairy Free Eats
-              </div>
-              <div>
-                <a target="_blank" href="https://dairy-free-food.fly.dev/">
-                  <img
-                    src="images/dairy-free-eats.png"
-                    alt="Workout Recorder"
-                  />
-                </a>
-                <div class="project-sublinks">
-                  <a target="_blank" href="https://dairy-free-food.fly.dev/"
-                    >Live</a
-                  >
-                  <a
-                    target="_blank"
-                    href="https://github.com/dacraw/dairy-free-eats"
-                    >Github</a
-                  >
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Rails 8 + React App allowing test Stripe transactions and
-                  order management via GraphQL API and Apollo Client
-                </h5>
-                <ul>
-                  <li>
-                    Order products created on Stripe using a test API key,
-                    manage order statuses as a Demo Admin and receive emails
-                    throughout the order status update process.
-                  </li>
-                  <li>
-                    Rails 8 authentication sends JSON responses that are invoked
-                    from React components with routing through React-Router v6.
-                  </li>
-                  <li>
-                    GraphQL API manages database mutation, such as changing
-                    order status through the React Admin Dashboard, with Apollo
-                    GraphQL codegen generating queries to be automatically
-                    imported into React components.
-                  </li>
-                  <li>
-                    Minimum 90% test coverage employing Rspec for request specs,
-                    Capybara for feature integration specs, and Jest/React
-                    Testing Library for comoponent unit tests -- all automated
-                    and performed upon Github pull request and deploy.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">
-                Workout Recorder
-              </div>
-              <div>
-                <a target="_blank" href="https://workout-recorder.fly.dev/">
-                  <img
-                    src="images/workout-recorder-dacraw.png"
-                    alt="Workout Recorder"
-                  />
-                </a>
-                <div class="project-sublinks">
-                  <a target="_blank" href="https://workout-recorder.fly.dev/"
-                    >Live</a
-                  >
-                  <a
-                    target="_blank"
-                    href="https://github.com/dacraw/workout-recorder"
-                    >Github</a
-                  >
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Rails 7 App that allows workouts to be recorded and analyzed
-                  by Gemini AI
-                </h5>
-                <ul>
-                  <li>
-                    Fully implemented using the Rails 7 framework in both the
-                    frontend and backend, with Turbo and StimulusJS on the
-                    frontend to increase interactivity by preventing page
-                    reloads for workout submissions.
-                  </li>
-                  <li>
-                    Google Gemini AI API used to analyze exercises as they are
-                    added to a workout, and later to evaluate the entire workout
-                    based on the exercises that compose it.
-                  </li>
-                  <li>
-                    Users first add a workout, then add exercises to the workout
-                    from a page that feels like an SPA and is constructed with a
-                    mobile-first approach. Rails controller actions manage the
-                    RESTful approach to persisting data, and Turbo allows for
-                    page updates without a full page reload.
-                  </li>
-                  <li>
-                    Users may receive suggested workouts by selecting muscle
-                    groups they wish to target and receiving a Gemini AI chatbot
-                    recommendation for which exercise to perform.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">CapApp</div>
-              <div>
-                <a target="_blank" href="https://cap-app1000.herokuapp.com">
-                  <img
-                    src="https://user-images.githubusercontent.com/59629330/87880605-f59f8f00-c9c0-11ea-8113-2ae27a63b7dc.png"
-                    alt="CapApp"
-                  />
-                </a>
-                <div class="project-sublinks">
-                  <a target="_blank" href="https://cap-app1000.herokuapp.com/"
-                    >Live</a
-                  >
-                  <a target="_blank" href="https://github.com/dacraw/CapApp"
-                    >Github</a
-                  >
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Financial investing project using Rails/React/Redux that
-                  allows users to create and maintain dummy stock portfolios.
-                </h5>
-                <ul>
-                  <li>
-                    Implemented interactive charts using Recharts for
-                    presentation and Cloud IEX API calls for current data, in
-                    order to provide real-time stock data representations of
-                    stocks and user portfolios.
-                  </li>
-                  <li>
-                    Developed backend API that uses Rails for RESTful HTTP
-                    processes, allowing users to asynchronously store and
-                    retrieve their stock and watchlist data.
-                  </li>
-                  <li>
-                    Create watchlists that are displayed and manipulated in a
-                    dashboard sidebar by using React components that incorporate
-                    Redux state, allowing for easy stock additions and removals.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">
-                Tower Defense
-              </div>
-              <div>
-                <a
-                  target="_blank"
-                  href="https://dc-tower-defense.herokuapp.com/"
-                >
-                  <img
-                    src="https://user-images.githubusercontent.com/59629330/87880683-a574fc80-c9c1-11ea-8358-80ff1db4f31c.png"
-                    alt="Tower Defense"
-                  />
-                </a>
-                <div class="project-sublinks">
-                  <a
-                    target="_blank"
-                    href="https://dacraw.github.io/tower-defense/"
-                    >Live</a
-                  >
-                  <a
-                    target="_blank"
-                    href="https://github.com/dacraw/tower-defense"
-                    >Github</a
-                  >
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Defend base against increasingly stronger invaders, employing
-                  Javascript, HTML, and CSS.
-                </h5>
-                <ul>
-                  <li>
-                    Implemented tower targeting system using iteration between
-                    enemies within range, causing towers to all focus on the
-                    closest enemy once it passes half the canvas.
-                  </li>
-                  <li>
-                    Leveraged requestAnimationFrame() and canvas to repeatedly
-                    and asynchronously draw and reposition elements linked to
-                    class instances, resulting in a tower defense game with
-                    animated waves of enemies and towers that aim at their
-                    current target.
-                  </li>
-                  <li>
-                    Incorporated asynchronous Javascript functions for gameplay
-                    control, allowing for various gameplay functions such as
-                    upgrading tower damage, tracking each enemy’s current
-                    health, and increasing resource generation rate.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">Egg Hunt</div>
-              <div>
-                <a
-                  target="_blank"
-                  href="https://dcraw-holidays.fly.dev/holidays/easter"
-                >
-                  <img
-                    src="https://gist.github.com/assets/59629330/b44fa7a9-54b4-464a-a156-e40680b963ba"
-                    alt="Tower Defense"
-                  />
-                </a>
-                <div class="project-sublinks">
-                  <a
-                    target="_blank"
-                    href="https://dcraw-holidays.fly.dev/holidays/easter"
-                    >Live</a
-                  >
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Find as many easter eggs as you can in this simple game
-                  demonstrating basic game logic and React Three Fiber
-                  implementation.
-                </h5>
-                <ul>
-                  <li>
-                    React Three Fiber is used to create the game world and
-                    Rapier to apply basic physics when clicking eggs.
-                  </li>
-                  <li>
-                    Zustand is the global state library that manages game state
-                    such as starting the game, knowing when to animate the bunny
-                    model and generate more eggs, and knowing when the game is
-                    finished.
-                  </li>
-                  <li>
-                    Prisma is used as the ORM with Postgresql as the database,
-                    so that users may submit their score after completing the
-                    game loop.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div class="w3-col l3 m6">
-            <div class="w3-display-container">
-              <div class="w3-display-topleft w3-black w3-padding">
-                Solitaire
-              </div>
-              <div>
-                <a
-                  target="_blank"
-                  href="https://solitaire-dallas-to-vegas.fly.dev/"
-                >
-                  <img src="images/solitaire.png" alt="Solitaire" />
-                </a>
-                <div class="project-sublinks">
-                  <a
-                    target="_blank"
-                    href="https://solitaire-dallas-to-vegas.fly.dev/"
-                    >Live</a
-                  >
-                  <a target="_blank" href="https://github.com/dacraw/solitaire"
-                    >Github</a
-                  >
-                </div>
-              </div>
-              <div>
-                <h5>
-                  Basic Solitaire game utilizing strictly HTML/CSS/Javascript
-                </h5>
-                <ul>
-                  <li>
-                    Organized classes with OOP structure in order to demonstrate
-                    understanding and increase organization of the project.
-                  </li>
-                  <li>
-                    Individual instances of classes, such as Card and
-                    TopCardColumn, interact with each other and their DOM
-                    elements in order to create an interactive experience with a
-                    stable win condition.
-                  </li>
-                  <li>
-                    This project was started on a plane flight from Dallas back
-                    home to Las Vegas, and continued shortly afterward as a
-                    means of practicing OOP principles and brush up on vanilla
-                    Javascript, HTML and CSS capabilities.
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+          </li>
 
-      <!-- About Section -->
-      <div class="w3-container w3-padding-32" id="about">
-        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
-          About
-        </h3>
-        <div class="flex-col">
-          <div class="w3-col l3 m6 w3-margin-bottom about-me">
-            <img
-              class="about-photo"
-              src="https://avatars0.githubusercontent.com/u/59629330?s=400&u=ae2b51f6beab4c89e1d2d6f5d1a6cb9eaf33f9dd&v=4"
-              alt="Douglas Crawford"
-            />
-            <h3>Douglas A. Crawford</h3>
-            <p class="w3-opacity">Software Developer</p>
+          <li class="project">
+            <a class="thumb" href="https://dairy-free-food.fly.dev/" target="_blank" rel="noopener">
+              <img src="images/dairy-free-eats.png" alt="Dairy Free Eats screenshot" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h3>Dairy Free Eats</h3>
+              <p>
+                A storefront with test Stripe checkout and an admin dashboard
+                for managing orders, with email updates at each status change.
+                A GraphQL API drives the React frontend, and the project has
+                90%+ test coverage that runs in CI on every PR and deploy.
+              </p>
+              <p class="tags">Rails 8 · React · GraphQL · Apollo · Stripe · RSpec · Jest</p>
+              <p class="project-links">
+                <a href="https://dairy-free-food.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
+                <a href="https://github.com/dacraw/dairy-free-eats" target="_blank" rel="noopener">Code ↗</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project">
+            <a class="thumb" href="https://workout-recorder.fly.dev/" target="_blank" rel="noopener">
+              <img src="images/workout-recorder-dacraw.png" alt="Workout Recorder screenshot" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h3>Workout Recorder</h3>
+              <p>
+                Log workouts and get feedback from Gemini AI on each exercise
+                and on the session as a whole. It feels like a single-page app
+                thanks to Turbo, and it can suggest exercises for the muscle
+                groups you pick.
+              </p>
+              <p class="tags">Rails 7 · Turbo · Stimulus · Gemini API</p>
+              <p class="project-links">
+                <a href="https://workout-recorder.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
+                <a href="https://github.com/dacraw/workout-recorder" target="_blank" rel="noopener">Code ↗</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project">
+            <a class="thumb" href="https://dcraw-holidays.fly.dev/holidays/easter" target="_blank" rel="noopener">
+              <img
+                src="https://gist.github.com/assets/59629330/b44fa7a9-54b4-464a-a156-e40680b963ba"
+                alt="Egg Hunt screenshot"
+                loading="lazy"
+              />
+            </a>
+            <div class="project-body">
+              <h3>Egg Hunt</h3>
+              <p>
+                A 3D Easter egg hunt game. Rapier handles the physics and
+                Zustand manages game state. Players can submit their scores to a
+                leaderboard backed by Postgres.
+              </p>
+              <p class="tags">React Three Fiber · Rapier · Zustand · Prisma</p>
+              <p class="project-links">
+                <a href="https://dcraw-holidays.fly.dev/holidays/easter" target="_blank" rel="noopener">Live ↗</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project">
+            <a class="thumb" href="https://solitaire-dallas-to-vegas.fly.dev/" target="_blank" rel="noopener">
+              <img src="images/solitaire.png" alt="Solitaire screenshot" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h3>Solitaire</h3>
+              <p>
+                Classic solitaire in vanilla JavaScript, written with an
+                object-oriented design. I started it on a flight from Dallas
+                home to Las Vegas.
+              </p>
+              <p class="tags">JavaScript · HTML · CSS</p>
+              <p class="project-links">
+                <a href="https://solitaire-dallas-to-vegas.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
+                <a href="https://github.com/dacraw/solitaire" target="_blank" rel="noopener">Code ↗</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project">
+            <a class="thumb" href="https://dacraw.github.io/tower-defense/" target="_blank" rel="noopener">
+              <img
+                src="https://user-images.githubusercontent.com/59629330/87880683-a574fc80-c9c1-11ea-8358-80ff1db4f31c.png"
+                alt="Tower Defense screenshot"
+                loading="lazy"
+              />
+            </a>
+            <div class="project-body">
+              <h3>Tower Defense</h3>
+              <p>
+                Defend your base against waves of stronger and stronger
+                invaders. Built on canvas and requestAnimationFrame, with tower
+                targeting, upgrades, and resource generation.
+              </p>
+              <p class="tags">JavaScript · Canvas</p>
+              <p class="project-links">
+                <a href="https://dacraw.github.io/tower-defense/" target="_blank" rel="noopener">Live ↗</a>
+                <a href="https://github.com/dacraw/tower-defense" target="_blank" rel="noopener">Code ↗</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="project">
+            <a class="thumb" href="https://github.com/dacraw/CapApp" target="_blank" rel="noopener">
+              <img
+                src="https://user-images.githubusercontent.com/59629330/87880605-f59f8f00-c9c0-11ea-8113-2ae27a63b7dc.png"
+                alt="CapApp screenshot"
+                loading="lazy"
+              />
+            </a>
+            <div class="project-body">
+              <h3>CapApp</h3>
+              <p>
+                Build and track mock stock portfolios and watchlists, with
+                live market data from the IEX Cloud API shown in interactive
+                charts.
+              </p>
+              <p class="tags">Rails · React · Redux · Recharts</p>
+              <p class="project-links">
+                <a href="https://github.com/dacraw/CapApp" target="_blank" rel="noopener">Code ↗</a>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about">
+        <div class="section-head">
+          <h2>About</h2>
+        </div>
+        <div class="about-grid">
+          <img
+            class="avatar"
+            src="https://avatars0.githubusercontent.com/u/59629330?s=400&u=ae2b51f6beab4c89e1d2d6f5d1a6cb9eaf33f9dd&v=4"
+            alt="Douglas Crawford"
+            width="120"
+            height="120"
+          />
+          <div class="prose">
             <p>
-              Full-stack software engineer looking for a result-oriented and
-              driven team. Enjoys problem solving and improving production
-              efficiency through automation.
+              I'm a full-stack software engineer who likes solving problems and
+              making teams faster through automation. Most of my work is in
+              Ruby on Rails and React. I write well-tested code and care about
+              interfaces that feel quick and work well on mobile.
             </p>
-            <!-- <p><a href="#contact" class="w3-button w3-light-grey w3-block">Contact</a></p> -->
-          </div>
-          <div class="short-bio">
             <p>
-              Hi! I'm Douglas Crawford and I'm a passionate software developer.
-              I really love working with React and Javascript because of their
-              asychronous functions that allow for an interactive web page
-              experience. I have built one full-stack project using
-              Rails/React/Redux, another using the Mongo/Express/React/Node
-              (MERN) stack, and a game using strictly Javascript/HTML/SASS with
-              no external libraries. Please check them out! I am looking for a
-              team project to work on together, and will bring an amicable
-              personality and strong Javascript and React skills to the table.
-              I'm always looking to master React and Javascript, but in my free
-              time I enjoy video gaming, Netflix binging, and when permitted,
-              playing at the gym.
+              Away from the keyboard you'll find me playing video games, working
+              through a Netflix queue, or at the gym.
             </p>
-            <div class="two-col">
-              <a class="resume" href="Douglas_Crawford_Resume.pdf">
-                <p class="view-resume">View my Resume.</p>
-                <img src="images/resume.png" />
-              </a>
-              <div class="social-links">
-                <p class="social-links-header">
-                  Reach out to me and say hello! &#128513;
-                </p>
-                <a
-                  title="Visit me on LinkedIn!"
-                  href="https://www.linkedin.com/in/doug-a-crawford/"
-                  ><img
-                    alt="Douglas-Crawford-LinkedIn"
-                    class="social-link"
-                    src="images/linkedin-logo.png"
-                /></a>
-                <a title="Visit me on Github!" href="https://github.com/dacraw"
-                  ><img
-                    alt="Douglas-Crawford-Github"
-                    class="social-link"
-                    src="images/github.png"
-                /></a>
-                <a
-                  title="Visit me on Angel List!"
-                  href="https://angel.co/u/douglas-crawford-7"
-                  ><img
-                    alt="Douglas-Crawford-Angellist"
-                    class="social-link"
-                    src="images/angellist.png"
-                /></a>
-              </div>
-            </div>
           </div>
         </div>
-      </div>
 
-      <!-- Skills Section -->
-      <div class="w3-container w3-padding-32" id="skills">
-        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
-          Skills
-        </h3>
-        <div class="skills-icons">
-          <img
-            src="images/javascript.png"
-            alt="Javascript"
-            title="Javascript"
-          />
-          <img src="images/github.png" alt="GitHub" title="GitHub" />
-          <img src="images/html5.png" alt="HTML5" title="HTML5" />
-          <img src="images/jquery.png" alt="jQuery" title="jQuery" />
-          <img src="images/css3.png" alt="CSS3" title="CSS3" />
-          <img src="images/express.png" alt="Express JS" title="Express JS" />
-          <img src="images/heroku.png" alt="Heroku" title="Heroku" />
-          <img src="images/mongodb.jpg" alt="MongoDB" title="MongoDB" />
-          <img src="images/node.jpg" alt="Node JS" title="Node JS" />
-          <img src="images/postgres.png" alt="Postgresql" title="Postgresql" />
-          <img src="images/postman.png" alt="Postman" title="Postman" />
-          <img src="images/rails.png" alt="Rails 5" title="Rails 5" />
-          <img src="images/react.png" alt="React" title="React" />
-          <img src="images/redux.png" alt="Redux" title="Redux" />
-          <img src="images/rspec.png" alt="RSpec" title="RSpec" />
-          <img src="images/ruby.webp" alt="Ruby" title="Ruby" />
-          <img src="images/sass.png" alt="Sass SCSS" title="Sass SCSS" />
-          <img
-            src="images/sql.png"
-            alt="SQL"
-            title="SQL - Structured Query Language"
-          />
-          <img
-            src="images/vscode.png"
-            alt="Microsoft Visual Studio Code"
-            title="Microsoft Visual Studio Code"
-          />
-          <img src="images/webpack.png" alt="Webpack" title="Webpack" />
-        </div>
-      </div>
+        <dl class="skills">
+          <div>
+            <dt>Languages</dt>
+            <dd>Ruby, JavaScript, TypeScript, SQL, HTML, CSS/Sass</dd>
+          </div>
+          <div>
+            <dt>Frameworks</dt>
+            <dd>Rails, React, React Router, Redux, Zustand, Express, Node</dd>
+          </div>
+          <div>
+            <dt>Data</dt>
+            <dd>PostgreSQL, MongoDB, GraphQL, Prisma</dd>
+          </div>
+          <div>
+            <dt>Testing &amp; tools</dt>
+            <dd>RSpec, Capybara, Jest, React Testing Library, Git, Fly.io</dd>
+          </div>
+        </dl>
+      </section>
 
-      <!-- Contact Section -->
-      <div class="w3-container w3-padding-32" id="contact">
-        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
-          Contact
-        </h3>
-        <p>Let's get in touch!</p>
-        <table>
-          <tbody>
-            <tr>
-              <th>Name:</th>
-              <td>Douglas Crawford</td>
-            </tr>
-            <tr>
-              <th>Phone:</th>
-              <td>(760) 219-0584</td>
-            </tr>
-            <tr>
-              <th>Email:</th>
-              <td>doug.a.crawford@gmail.com</td>
-            </tr>
-            <tr>
-              <th>Links:</th>
-              <td>
-                <a href="http://github.com/dacraw" target="_blank">Github</a>
-                <a
-                  href="https://www.linkedin.com/in/doug-a-crawford/"
-                  target="_blank"
-                  >LinkedIn</a
-                >
-                <a href="https://angel.co/u/douglas-crawford-7" target="_blank"
-                  >AngelList</a
-                >
-              </td>
-            </tr>
-            <tr>
-              <th>Location:</th>
-              <td>Henderson, NV</td>
-            </tr>
-            <tr>
-              <th>Resume:</th>
-              <td>
-                <a href="Douglas_Crawford_Resume.pdf"
-                  >Douglas Crawford Resume - Full-Stack Web Developer</a
-                >
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+      <!-- Contact -->
+      <section id="contact" class="section contact">
+        <h2>Let's work together.</h2>
+        <p class="muted">
+          I'm open to new roles and interesting projects. The best way to
+          reach me is email.
+        </p>
+        <a class="email" href="mailto:doug.a.crawford@gmail.com">doug.a.crawford@gmail.com</a>
+      </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="w3-center w3-black w3-padding-16">
-      <!-- <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-text-green">w3.css</a></p> -->
-      <div>
-        <h4>Personal Online Links:</h4>
-        <a target="_blank" href="https://github.com/dacraw">Github</a>
-        <a target="_blank" href="https://www.linkedin.com/in/doug-a-crawford/"
-          >LinkedIn</a
-        >
-        <a target="_blank" href="https://angel.co/u/douglas-crawford-7"
-          >AngelList</a
-        >
-      </div>
-      <div>
-        <h4>Projects:</h4>
-        <div
-          style="
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0 1em;
-            justify-content: center;
-          "
-        >
-          <a target="_blank" href="http://cap-app1000.herokuapp.com/">CapApp</a>
-          <a
-            target="_blank"
-            href="https://dcraw-holidays.fly.dev/holidays/easter"
-            >Egg Hunt</a
-          >
-          <a target="_blank" href="https://solitaire-dallas-to-vegas.fly.dev/"
-            >Solitaire</a
-          >
-          <a target="_blank" href="https://dacraw.github.io/tower-defense"
-            >Tower Defense</a
-          >
-          <a target="_blank" href="https://workout-recorder.fly.dev/"
-            >Workout Recorder</a
-          >
-        </div>
-      </div>
-      <div class="contact">
-        <h3>Douglas A. Crawford</h3>
-        <h3>Full-Stack Web Developer</h3>
-        <h3>doug.a.crawford@gmail.com</h3>
-        <h3>(760) 219-0584</h3>
-      </div>
+    <footer class="container footer">
+      <span>© <span id="year">2026</span> Douglas Crawford</span>
+      <span class="footer-links">
+        <a href="https://github.com/dacraw" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/doug-a-crawford/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="Douglas_Crawford_Resume.pdf" target="_blank">Résumé</a>
+      </span>
     </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
