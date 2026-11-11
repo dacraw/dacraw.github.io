@@ -262,6 +262,60 @@ p {
   border-color: var(--text);
 }
 
+/* Experience */
+.jobs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 48px;
+}
+
+.job-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 12px;
+}
+
+.job h3 {
+  font-size: 18px;
+}
+
+.job h3 .muted {
+  font-weight: 400;
+}
+
+.job-dates {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.job ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.job ul li + li {
+  margin-top: 6px;
+}
+
+.job ul li::marker {
+  color: var(--border);
+}
+
+.job .tags {
+  margin-top: 14px;
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
 /* About */
 .about-grid {
   display: grid;
@@ -382,6 +436,10 @@ p {
     gap: 16px;
   }
 
+  .job ul {
+    font-size: 14px;
+  }
+
   .intro {
     padding: 64px 0 56px;
   }
@@ -408,6 +466,17 @@ p {
   .skills > div {
     grid-template-columns: 1fr;
     gap: 4px;
+  }
+}
+
+/* Small phones: four nav links don't fit beside the name */
+@media (max-width: 480px) {
+  .nav-name {
+    display: none;
+  }
+
+  .nav-inner {
+    justify-content: center;
   }
 }
 

@@ -1,14 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Douglas Crawford — Full-Stack Developer</title>
+    <title>Douglas Crawford — Full-Stack Software Engineer</title>
     <meta
       name="description"
-      content="Douglas Crawford is a full-stack developer in Henderson, NV building with Rails, React, and TypeScript."
+      content="Douglas Crawford is a full-stack software engineer building enterprise apps with .NET, Angular, React, and Azure."
     />
-    <meta property="og:title" content="Douglas Crawford — Full-Stack Developer" />
+    <meta
+      property="og:title"
+      content="Douglas Crawford — Full-Stack Software Engineer"
+    />
     <meta
       property="og:image"
       content="https://user-images.githubusercontent.com/59629330/88467638-09f2f880-cea7-11ea-8579-1a53b67fe325.png"
@@ -46,7 +49,8 @@
       <div class="container nav-inner">
         <a href="#top" class="nav-name">Douglas Crawford</a>
         <nav>
-          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Projects</a>
           <a href="#about">About</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -56,30 +60,132 @@
     <main id="top" class="container">
       <!-- Intro -->
       <section class="intro">
-        <p class="eyebrow">Full-stack developer · Henderson, NV</p>
+        <p class="eyebrow">Full-stack software engineer · Dallas, TX</p>
         <h1>
-          I build web apps with Rails&nbsp;and&nbsp;React —
+          I build full-stack apps with .NET, Angular, and&nbsp;React —
           <span class="muted">from the database to the last pixel.</span>
         </h1>
         <div class="intro-links">
-          <a class="button" href="mailto:doug.a.crawford@gmail.com">Get in touch</a>
-          <a class="link" href="Douglas_Crawford_Resume.pdf" target="_blank">Résumé ↗</a>
-          <a class="link" href="https://github.com/dacraw" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="link" href="https://www.linkedin.com/in/doug-a-crawford/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="button" href="mailto:doug.a.crawford@gmail.com"
+            >Get in touch</a
+          >
+          <a class="link" href="Douglas_Crawford_Resume.pdf" target="_blank"
+            >Résumé ↗</a
+          >
+          <a
+            class="link"
+            href="https://github.com/dacraw"
+            target="_blank"
+            rel="noopener"
+            >GitHub ↗</a
+          >
+          <a
+            class="link"
+            href="https://www.linkedin.com/in/doug-a-crawford/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn ↗</a
+          >
         </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="section-head">
+          <h2>Experience</h2>
+        </div>
+
+        <ol class="jobs">
+          <li class="job">
+            <div class="job-head">
+              <h3>
+                Enterprise Data Full-Stack Developer
+                <span class="muted">· NTT DATA</span>
+              </h3>
+              <span class="job-dates">Jan 2025 – Present</span>
+            </div>
+            <ul>
+              <li>
+                Designed a centralized data hub on a .NET Core Web API that
+                replaced legacy Excel spreadsheets and sped up Power BI
+                analytics.
+              </li>
+              <li>
+                Shipped a control-room chemical testing tablet app for 20+
+                users, with real-time validation and Entra ID role-based
+                authorization.
+              </li>
+              <li>
+                Built an Angular/.NET briefing app with Safety stakeholders that
+                was widely adopted, even by users wary of new tech.
+              </li>
+              <li>
+                Cut frontend development and release cycles by 75% by building
+                custom Nx generators for an Angular monorepo.
+              </li>
+              <li>
+                Automated government mining-data collection with a Selenium C#
+                crawler integrated with Boomi and MS SQL.
+              </li>
+              <li>
+                Mentored junior engineers and set Azure DevOps standards across
+                5 repositories and 15 projects.
+              </li>
+            </ul>
+            <p class="tags">
+              C# · .NET Core · Angular · Nx · MS SQL · Azure · Entra ID
+            </p>
+          </li>
+
+          <li class="job">
+            <div class="job-head">
+              <h3>
+                Full-Stack Software Developer
+                <span class="muted">· SumZero</span>
+              </h3>
+              <span class="job-dates">Sep 2020 – Dec 2023</span>
+            </div>
+            <ul>
+              <li>
+                Built GraphQL queries and Apollo Client cache updates for React
+                components, cutting page load times by 30%.
+              </li>
+              <li>
+                Merged 255 pull requests, including a YouTube video module and a
+                draggable dashboard.
+              </li>
+              <li>
+                Kept full unit and integration test coverage with RSpec,
+                Capybara, and React Testing Library, automated through CircleCI.
+              </li>
+            </ul>
+            <p class="tags">
+              Ruby on Rails · React · Node.js · GraphQL · Apollo · AWS
+            </p>
+          </li>
+        </ol>
       </section>
 
       <!-- Work -->
       <section id="work" class="section">
         <div class="section-head">
-          <h2>Selected work</h2>
+          <h2>Side projects</h2>
           <p class="note">Hosted demos may take a few seconds to wake up.</p>
         </div>
 
         <ul class="projects">
           <li class="project">
-            <a class="thumb" href="https://proposals.fly.dev/" target="_blank" rel="noopener">
-              <img src="images/invoicer123.png" alt="Invoicer123 screenshot" loading="lazy" />
+            <a
+              class="thumb"
+              href="https://proposals.fly.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/invoicer123.png"
+                alt="Invoicer123 screenshot"
+                loading="lazy"
+              />
             </a>
             <div class="project-body">
               <h3>Invoicer123</h3>
@@ -88,36 +194,73 @@
                 them as PDFs. The preview is rendered in React and generated by
                 jsPDF; invoices persist to Postgres through Prisma.
               </p>
-              <p class="tags">React Router 7 · React Hook Form · jsPDF · Prisma · PostgreSQL</p>
+              <p class="tags">
+                React Router 7 · React Hook Form · jsPDF · Prisma · PostgreSQL
+              </p>
               <p class="project-links">
-                <a href="https://proposals.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
+                <a
+                  href="https://proposals.fly.dev/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live ↗</a
+                >
               </p>
             </div>
           </li>
 
           <li class="project">
-            <a class="thumb" href="https://dairy-free-food.fly.dev/" target="_blank" rel="noopener">
-              <img src="images/dairy-free-eats.png" alt="Dairy Free Eats screenshot" loading="lazy" />
+            <a
+              class="thumb"
+              href="https://dairy-free-food.fly.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/dairy-free-eats.png"
+                alt="Dairy Free Eats screenshot"
+                loading="lazy"
+              />
             </a>
             <div class="project-body">
               <h3>Dairy Free Eats</h3>
               <p>
                 A storefront with test Stripe checkout and an admin dashboard
-                for managing orders, with email updates at each status change.
-                A GraphQL API drives the React frontend, and the project has
-                90%+ test coverage that runs in CI on every PR and deploy.
+                for managing orders, with email updates at each status change. A
+                GraphQL API drives the React frontend, and the project has 90%+
+                test coverage that runs in CI on every PR and deploy.
               </p>
-              <p class="tags">Rails 8 · React · GraphQL · Apollo · Stripe · RSpec · Jest</p>
+              <p class="tags">
+                Rails 8 · React · GraphQL · Apollo · Stripe · RSpec · Jest
+              </p>
               <p class="project-links">
-                <a href="https://dairy-free-food.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
-                <a href="https://github.com/dacraw/dairy-free-eats" target="_blank" rel="noopener">Code ↗</a>
+                <a
+                  href="https://dairy-free-food.fly.dev/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live ↗</a
+                >
+                <a
+                  href="https://github.com/dacraw/dairy-free-eats"
+                  target="_blank"
+                  rel="noopener"
+                  >Code ↗</a
+                >
               </p>
             </div>
           </li>
 
           <li class="project">
-            <a class="thumb" href="https://workout-recorder.fly.dev/" target="_blank" rel="noopener">
-              <img src="images/workout-recorder-dacraw.png" alt="Workout Recorder screenshot" loading="lazy" />
+            <a
+              class="thumb"
+              href="https://workout-recorder.fly.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/workout-recorder-dacraw.png"
+                alt="Workout Recorder screenshot"
+                loading="lazy"
+              />
             </a>
             <div class="project-body">
               <h3>Workout Recorder</h3>
@@ -129,14 +272,29 @@
               </p>
               <p class="tags">Rails 7 · Turbo · Stimulus · Gemini API</p>
               <p class="project-links">
-                <a href="https://workout-recorder.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
-                <a href="https://github.com/dacraw/workout-recorder" target="_blank" rel="noopener">Code ↗</a>
+                <a
+                  href="https://workout-recorder.fly.dev/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live ↗</a
+                >
+                <a
+                  href="https://github.com/dacraw/workout-recorder"
+                  target="_blank"
+                  rel="noopener"
+                  >Code ↗</a
+                >
               </p>
             </div>
           </li>
 
           <li class="project">
-            <a class="thumb" href="https://dcraw-holidays.fly.dev/holidays/easter" target="_blank" rel="noopener">
+            <a
+              class="thumb"
+              href="https://dcraw-holidays.fly.dev/holidays/easter"
+              target="_blank"
+              rel="noopener"
+            >
               <img
                 src="https://gist.github.com/assets/59629330/b44fa7a9-54b4-464a-a156-e40680b963ba"
                 alt="Egg Hunt screenshot"
@@ -152,14 +310,28 @@
               </p>
               <p class="tags">React Three Fiber · Rapier · Zustand · Prisma</p>
               <p class="project-links">
-                <a href="https://dcraw-holidays.fly.dev/holidays/easter" target="_blank" rel="noopener">Live ↗</a>
+                <a
+                  href="https://dcraw-holidays.fly.dev/holidays/easter"
+                  target="_blank"
+                  rel="noopener"
+                  >Live ↗</a
+                >
               </p>
             </div>
           </li>
 
           <li class="project">
-            <a class="thumb" href="https://solitaire-dallas-to-vegas.fly.dev/" target="_blank" rel="noopener">
-              <img src="images/solitaire.png" alt="Solitaire screenshot" loading="lazy" />
+            <a
+              class="thumb"
+              href="https://solitaire-dallas-to-vegas.fly.dev/"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="images/solitaire.png"
+                alt="Solitaire screenshot"
+                loading="lazy"
+              />
             </a>
             <div class="project-body">
               <h3>Solitaire</h3>
@@ -170,14 +342,29 @@
               </p>
               <p class="tags">JavaScript · HTML · CSS</p>
               <p class="project-links">
-                <a href="https://solitaire-dallas-to-vegas.fly.dev/" target="_blank" rel="noopener">Live ↗</a>
-                <a href="https://github.com/dacraw/solitaire" target="_blank" rel="noopener">Code ↗</a>
+                <a
+                  href="https://solitaire-dallas-to-vegas.fly.dev/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live ↗</a
+                >
+                <a
+                  href="https://github.com/dacraw/solitaire"
+                  target="_blank"
+                  rel="noopener"
+                  >Code ↗</a
+                >
               </p>
             </div>
           </li>
 
           <li class="project">
-            <a class="thumb" href="https://dacraw.github.io/tower-defense/" target="_blank" rel="noopener">
+            <a
+              class="thumb"
+              href="https://dacraw.github.io/tower-defense/"
+              target="_blank"
+              rel="noopener"
+            >
               <img
                 src="https://user-images.githubusercontent.com/59629330/87880683-a574fc80-c9c1-11ea-8358-80ff1db4f31c.png"
                 alt="Tower Defense screenshot"
@@ -193,14 +380,29 @@
               </p>
               <p class="tags">JavaScript · Canvas</p>
               <p class="project-links">
-                <a href="https://dacraw.github.io/tower-defense/" target="_blank" rel="noopener">Live ↗</a>
-                <a href="https://github.com/dacraw/tower-defense" target="_blank" rel="noopener">Code ↗</a>
+                <a
+                  href="https://dacraw.github.io/tower-defense/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live ↗</a
+                >
+                <a
+                  href="https://github.com/dacraw/tower-defense"
+                  target="_blank"
+                  rel="noopener"
+                  >Code ↗</a
+                >
               </p>
             </div>
           </li>
 
           <li class="project">
-            <a class="thumb" href="https://github.com/dacraw/CapApp" target="_blank" rel="noopener">
+            <a
+              class="thumb"
+              href="https://github.com/dacraw/CapApp"
+              target="_blank"
+              rel="noopener"
+            >
               <img
                 src="https://user-images.githubusercontent.com/59629330/87880605-f59f8f00-c9c0-11ea-8113-2ae27a63b7dc.png"
                 alt="CapApp screenshot"
@@ -210,13 +412,17 @@
             <div class="project-body">
               <h3>CapApp</h3>
               <p>
-                Build and track mock stock portfolios and watchlists, with
-                live market data from the IEX Cloud API shown in interactive
-                charts.
+                Build and track mock stock portfolios and watchlists, with live
+                market data from the IEX Cloud API shown in interactive charts.
               </p>
               <p class="tags">Rails · React · Redux · Recharts</p>
               <p class="project-links">
-                <a href="https://github.com/dacraw/CapApp" target="_blank" rel="noopener">Code ↗</a>
+                <a
+                  href="https://github.com/dacraw/CapApp"
+                  target="_blank"
+                  rel="noopener"
+                  >Code ↗</a
+                >
               </p>
             </div>
           </li>
@@ -239,9 +445,11 @@
           <div class="prose">
             <p>
               I'm a full-stack software engineer who likes solving problems and
-              making teams faster through automation. Most of my work is in
-              Ruby on Rails and React. I write well-tested code and care about
-              interfaces that feel quick and work well on mobile.
+              making teams faster through automation. These days I build
+              enterprise data apps with .NET, Angular, and Azure. Before that I
+              spent three years shipping Rails and React features. I write
+              well-tested code and care about interfaces that feel quick and
+              work well on mobile.
             </p>
             <p>
               Away from the keyboard you'll find me playing video games, working
@@ -253,19 +461,36 @@
         <dl class="skills">
           <div>
             <dt>Languages</dt>
-            <dd>Ruby, JavaScript, TypeScript, SQL, HTML, CSS/Sass</dd>
+            <dd>C#, TypeScript, JavaScript, Ruby, SQL, HTML, CSS</dd>
           </div>
           <div>
             <dt>Frameworks</dt>
-            <dd>Rails, React, React Router, Redux, Zustand, Express, Node</dd>
+            <dd>.NET Core, Angular, React, Node.js, Ruby on Rails, GraphQL</dd>
           </div>
           <div>
-            <dt>Data</dt>
-            <dd>PostgreSQL, MongoDB, GraphQL, Prisma</dd>
+            <dt>Data &amp; cloud</dt>
+            <dd>MS SQL, PostgreSQL, Azure, Azure AI, Entra ID, AWS</dd>
           </div>
           <div>
-            <dt>Testing &amp; tools</dt>
-            <dd>RSpec, Capybara, Jest, React Testing Library, Git, Fly.io</dd>
+            <dt>Tools</dt>
+            <dd>
+              Git, Nx, Docker, Selenium, Jira, RSpec, Jest, Copilot, Gemini
+            </dd>
+          </div>
+          <div>
+            <dt>Certification</dt>
+            <dd>
+              Microsoft Certified: Azure AI Cloud Developer Associate (AI-200),
+              2026
+            </dd>
+          </div>
+          <div>
+            <dt>Education</dt>
+            <dd>
+              MBA (Accounting), Keller School of Management<br />
+              BA, International Studies, UC Irvine<br />
+              Full-Stack Software Engineering, App Academy
+            </dd>
           </div>
         </dl>
       </section>
@@ -274,18 +499,27 @@
       <section id="contact" class="section contact">
         <h2>Let's work together.</h2>
         <p class="muted">
-          I'm open to new roles and interesting projects. The best way to
-          reach me is email.
+          I'm open to new roles and interesting projects. The best way to reach
+          me is email.
         </p>
-        <a class="email" href="mailto:doug.a.crawford@gmail.com">doug.a.crawford@gmail.com</a>
+        <a class="email" href="mailto:doug.a.crawford@gmail.com"
+          >doug.a.crawford@gmail.com</a
+        >
       </section>
     </main>
 
     <footer class="container footer">
       <span>© <span id="year">2026</span> Douglas Crawford</span>
       <span class="footer-links">
-        <a href="https://github.com/dacraw" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/doug-a-crawford/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/dacraw" target="_blank" rel="noopener"
+          >GitHub</a
+        >
+        <a
+          href="https://www.linkedin.com/in/doug-a-crawford/"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn</a
+        >
         <a href="Douglas_Crawford_Resume.pdf" target="_blank">Résumé</a>
       </span>
     </footer>
